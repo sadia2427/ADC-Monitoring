@@ -1,0 +1,19 @@
+{
+  "name": "adc-monitor",
+  "version": "1.0.0",
+  "description": "ADC NVR & Camera Monitoring Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.18.1",
+    "express": "^4.18.2",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.13",
+    "ping": "^0.4.4",
+    "puppeteer-core": "^25.2.1",
+    "socket.io": "^4.7.5"
+  }
+}
